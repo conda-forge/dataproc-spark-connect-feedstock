@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.0"
+  version: "1.1.1"
 
 package:
   name: dataproc-spark-connect
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dataproc-spark-connect/dataproc_spark_connect-${{ version }}.tar.gz
-  sha256: c4d7337a422e80fe6c5cab7ca4e642de5948c6f5dcbe2e6d6ae4aafd32aad55e
+  sha256: c2bf80e0b1d485270e824bc45e78cdac1b02fba11c8fc7750e2ca8582ccd7c29
 
 build:
   number: 0
